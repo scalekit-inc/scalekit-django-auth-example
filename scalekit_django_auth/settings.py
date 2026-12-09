@@ -93,7 +93,7 @@ SESSION_COOKIE_SAMESITE = 'Lax'
 SESSION_SAVE_EVERY_REQUEST = True  # Save session on every request to ensure state persistence
 
 # Scalekit Configuration
-SCALEKIT_ENV_URL = os.getenv('SCALEKIT_ENV_URL', os.getenv('SCALEKIT_DOMAIN', ''))
+SCALEKIT_ENVIRONMENT_URL = os.getenv('SCALEKIT_ENVIRONMENT_URL', '')
 SCALEKIT_CLIENT_ID = os.getenv('SCALEKIT_CLIENT_ID', '')
 SCALEKIT_CLIENT_SECRET = os.getenv('SCALEKIT_CLIENT_SECRET', '')
 SCALEKIT_REDIRECT_URI = os.getenv('SCALEKIT_REDIRECT_URI', 'http://localhost:8000/auth/callback')
